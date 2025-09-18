@@ -5,7 +5,7 @@ public class Main {
         int intOperandA = 5;
         int intOperandB = 10;
         int inSum  = intOperandA + intOperandB;
-        System.out.println("The sum of" + intOperandA + " and " + intOperandB + " is " + inSum);
+        System.out.println("The sum of " + intOperandA + " and " + intOperandB + " is " + inSum);
 
         // rest of the int expressions here
 
